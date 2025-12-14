@@ -1,0 +1,66 @@
+/* editprofile.css */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f1ea; /* Light brown background */
+    color: #5a3a22; /* Dark brown text color */
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #5a3a22; /* Dark brown heading */
+    text-align: center;
+}
+
+table {
+    width: 20%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #e6d5b8; /* Light brown table background */
+    padding: 20px;
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 40%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #5a3a22; /* Dark brown border */
+    border-radius: 5px; /* Rounded corners */
+    background-color: #f4f1ea; /* Light background */
+    color: #5a3a22; /* Dark brown text */
+}
+
+input[type="submit"] {
+    background-color: #5a3a22; /* Dark brown button background */
+    color: #f4f1ea; /* Light text color */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #8b5a2b; /* Medium brown on hover */
+}
+
+a {
+    color: #5a3a22; /* Dark brown link color */
+    text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+span {
+    font-size: 12px;
+    color: red; /* Error message color */
+}

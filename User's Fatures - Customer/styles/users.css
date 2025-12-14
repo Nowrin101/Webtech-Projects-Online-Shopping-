@@ -1,0 +1,62 @@
+/* user.css */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f1ea; /* Light brown background */
+    color: #5a3a22; /* Dark brown text color */
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #5a3a22; /* Dark brown heading */
+    text-align: center;
+}
+
+table {
+    width: 60%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #e6d5b8; /* Light brown table background */
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #5a3a22; /* Dark brown border */
+}
+
+th {
+    background-color: #5a3a22; /* Dark brown header background */
+    color: #f4f1ea; /* Light text color for header */
+}
+
+a {
+    color: #8b5a2b; /* Medium brown link color */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.button-container {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px; /* Space between buttons */
+}
+
+.button-container a {
+    background-color: #5a3a22; /* Dark brown button background */
+    color: #f4f1ea; /* Light text color */
+    padding: 10px 20px;
+    border-radius: 5px; /* Rounded corners */
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.button-container a:hover {
+    background-color: #8b5a2b; /* Medium brown on hover */
+    text-decoration: none;
+}
